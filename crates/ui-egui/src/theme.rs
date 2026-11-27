@@ -157,27 +157,27 @@ impl Tokens {
     pub fn for_brightness(b: Brightness) -> Self {
         let base = Tokens {
             dark: true,
-            chrome: hex(0x0b0d12),
-            panel: hex(0x181b22),
-            row: hex(0x13161c),
-            row_hover: hex(0x262b35),
-            row_selected: hex(0x3a2a2c),
-            separator: hex(0x232832),
-            text: hex(0xdfe4ec),
-            text_dim: hex(0x969faf),
+            chrome: hex(0x121212),
+            panel: hex(0x1c1c1c),
+            row: hex(0x171717),
+            row_hover: hex(0x272727),
+            row_selected: hex(0x322828),
+            separator: hex(0x282828),
+            text: hex(0xdedede),
+            text_dim: hex(0x9c9c9c),
             text_strong: hex(0xffffff),
             accent: hex(0xe58a4e),
             accent_strong: hex(0xc2672b),
             accent_dim: hex(0x5a3e30),
-            field: hex(0x0f1116),
-            field_border: hex(0x2c323e),
-            button: hex(0x282d37),
-            button_border: hex(0x4a5363),
-            tool_active: hex(0x2f3541),
+            field: hex(0x141414),
+            field_border: hex(0x2e2e2e),
+            button: hex(0x282828),
+            button_border: hex(0x4c4c4c),
+            tool_active: hex(0x323232),
             danger: hex(0xe0554a),
             warning: hex(0xe0b040),
-            viewport: hex(0x272b31),
-            viewport_text: hex(0x9aa1ad),
+            viewport: hex(0x282828),
+            viewport_text: hex(0x969696),
             viewport_accent: hex(0xe58a4e),
             radius: 5,
         };
@@ -185,18 +185,18 @@ impl Tokens {
         match b {
             Brightness::Dark => base,
             Brightness::MediumDark => Tokens {
-                chrome: hex(0x1b1f27),
-                panel: hex(0x272c36),
-                row: hex(0x21262f),
-                row_hover: hex(0x353c49),
-                separator: hex(0x323946),
-                text: hex(0xe4e9f1),
-                text_dim: hex(0x99a2b2),
-                field: hex(0x1a1e26),
-                field_border: hex(0x3a414e),
-                button: hex(0x39404d),
-                button_border: hex(0x5a6476),
-                tool_active: hex(0x3d4553),
+                chrome: hex(0x1c1c1c),
+                panel: hex(0x282828),
+                row: hex(0x222222),
+                row_hover: hex(0x343434),
+                separator: hex(0x323232),
+                text: hex(0xe6e6e6),
+                text_dim: hex(0xa4a4a4),
+                field: hex(0x1c1c1c),
+                field_border: hex(0x3c3c3c),
+                button: hex(0x363636),
+                button_border: hex(0x585858),
+                tool_active: hex(0x3e3e3e),
                 ..base
             },
             Brightness::MediumLight => Tokens {
@@ -294,7 +294,7 @@ pub fn semibold(size: f32) -> FontId {
 pub(crate) const SEMIBOLD: &str = "ui-semibold";
 
 /// Colour of the hard, unblurred shadow under the panel's own popups (pickers, menus, tips)
-pub(crate) const HARD_SHADOW: Color32 = Color32::from_rgb(12, 14, 18);
+pub(crate) const HARD_SHADOW: Color32 = Color32::from_rgb(14, 14, 14);
 
 /// The app's fonts: Inter (regular and semibold) when built with craft-fonts, egui's defaults
 /// otherwise, egui's monospace face for values, and the Phosphor icon font (`fonts::UiFonts`
